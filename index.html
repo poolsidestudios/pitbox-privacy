@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Pit Box Moto</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --petrol: #1a3a4a;
+      --petrol-mid: #2a5068;
+      --burnt: #c0571a;
+      --cream: #f5f0e8;
+      --cream-dark: #ede7d9;
+      --ink: #1a1a18;
+      --ink-light: #4a4a46;
+      --rule: rgba(26,58,74,0.12);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--petrol);
+      padding: 56px 40px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        repeating-linear-gradient(
+          -45deg,
+          transparent,
+          transparent 40px,
+          rgba(255,255,255,0.02) 40px,
+          rgba(255,255,255,0.02) 41px
+        );
+    }
+
+    .header-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 100px;
+      padding: 6px 14px 6px 8px;
+      margin-bottom: 28px;
+    }
+
+    .app-icon {
+      width: 28px;
+      height: 28px;
+      background: var(--burnt);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .app-name {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(32px, 5vw, 48px);
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: rgba(255,255,255,0.55);
+    }
+
+    .header-meta {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: rgba(255,255,255,0.4);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ── Callout banner ── */
+    .callout {
+      background: var(--burnt);
+      padding: 20px 40px;
+    }
+
+    .callout-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .callout-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .callout p {
+      font-size: 14px;
+      color: #fff;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    .callout strong {
+      font-weight: 500;
+    }
+
+    /* ── Main content ── */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 40px 96px;
+    }
+
+    section {
+      margin-bottom: 52px;
+      padding-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    .section-number {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--burnt);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 24px;
+      color: var(--petrol);
+      margin-bottom: 18px;
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--ink-light);
+      margin-bottom: 14px;
+      line-height: 1.75;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Zero-data card ── */
+    .zero-card {
+      background: var(--petrol);
+      border-radius: 16px;
+      padding: 32px 36px;
+      margin: 28px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .zero-card::after {
+      content: '0';
+      position: absolute;
+      right: -10px;
+      top: -20px;
+      font-family: 'DM Serif Display', serif;
+      font-size: 160px;
+      color: rgba(255,255,255,0.04);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .zero-card p {
+      color: rgba(255,255,255,0.75);
+      font-size: 15px;
+      margin-bottom: 0;
+    }
+
+    .zero-card strong {
+      color: #fff;
+      font-weight: 500;
+    }
+
+    /* ── Fact list ── */
+    .fact-list {
+      list-style: none;
+      margin: 20px 0;
+    }
+
+    .fact-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 15px;
+      color: var(--ink-light);
+      line-height: 1.6;
+    }
+
+    .fact-list li:last-child { border-bottom: none; }
+
+    .fact-list li::before {
+      content: '✓';
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      color: var(--burnt);
+      font-weight: 500;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    /* ── Contact ── */
+    .contact-block {
+      background: var(--cream-dark);
+      border-left: 3px solid var(--burnt);
+      border-radius: 0 12px 12px 0;
+      padding: 24px 28px;
+      margin-top: 20px;
+    }
+
+    .contact-block p {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .contact-block a {
+      font-family: 'DM Mono', monospace;
+      font-size: 13px;
+      color: var(--petrol);
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid var(--petrol-mid);
+    }
+
+    .contact-block a:hover {
+      color: var(--burnt);
+      border-color: var(--burnt);
+    }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--petrol);
+      padding: 32px 40px;
+      text-align: center;
+    }
+
+    footer p {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      header, .callout { padding-left: 24px; padding-right: 24px; }
+      main { padding: 48px 24px 72px; }
+      footer { padding: 28px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="app-badge">
+      <div class="app-icon">🏍</div>
+      <span class="app-name">Pit Box Moto</span>
+    </div>
+    <h1>Privacy <em>Policy</em></h1>
+    <p class="header-meta">Effective date — June 7, 2026 &nbsp;·&nbsp; Poolside Studios</p>
+  </div>
+</header>
+
+<div class="callout">
+  <div class="callout-inner">
+    <span class="callout-icon">🔒</span>
+    <p><strong>Short version:</strong> Pit Box Moto collects no personal data, transmits nothing off your device, and never will. Everything stays on your phone.</p>
+  </div>
+</div>
+
+<main>
+
+  <section>
+    <div class="section-number">01 — Overview</div>
+    <h2>Your data stays on your device. Full stop.</h2>
+    <p>Pit Box Moto is a motorcycle service records and garage management app built by Poolside Studios. We designed it from the ground up to work entirely on your device — no accounts, no cloud sync, no servers.</p>
+    <div class="zero-card">
+      <p><strong>Zero data collected. Zero data transmitted. Zero servers involved.</strong> Your bikes, your service history, your mileage — all of it lives exclusively on your iPhone and nowhere else.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-number">02 — What We Collect</div>
+    <h2>Nothing.</h2>
+    <p>We do not collect, store, or process any personal information. Here is what that means in plain terms:</p>
+    <ul class="fact-list">
+      <li>No name, email address, or contact information is ever requested or stored.</li>
+      <li>No location data is accessed or tracked.</li>
+      <li>No analytics, usage statistics, or behavioral data is gathered.</li>
+      <li>No crash reporting or diagnostics data is sent to any server.</li>
+      <li>No advertising identifiers or tracking cookies are used.</li>
+      <li>No account creation is required — or possible.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-number">03 — Your Garage Data</div>
+    <h2>Yours, completely.</h2>
+    <p>All data you enter into Pit Box Moto — bike profiles, service records, fuel logs, costs, notes, photos — is stored locally on your device using Apple's built-in storage frameworks.</p>
+    <p>This data never leaves your device through us. It is not backed up to our servers (we have none). If you use Apple's iCloud Backup, that data may be included in your personal iCloud backup under Apple's privacy policy — but that is between you and Apple, not us.</p>
+    <p>If you delete the app, all data is deleted with it. We have no copy and no way to recover it.</p>
+  </section>
+
+  <section>
+    <div class="section-number">04 — Third Parties</div>
+    <h2>No third-party SDKs. No trackers.</h2>
+    <p>Pit Box Moto does not include any third-party analytics libraries, advertising SDKs, or tracking frameworks. There are no hidden integrations that could send your data anywhere.</p>
+    <p>The only external service the app interacts with is Apple's App Store for purchase verification (if you unlock a paid feature). That interaction is handled entirely by Apple under their own privacy policy.</p>
+  </section>
+
+  <section>
+    <div class="section-number">05 — Children</div>
+    <h2>Safe for all ages by design.</h2>
+    <p>Since we collect no personal information from anyone, there is nothing to distinguish about users of any age. Pit Box Moto does not collect data from children or adults.</p>
+  </section>
+
+  <section>
+    <div class="section-number">06 — Changes to This Policy</div>
+    <h2>If anything changes, you'll know.</h2>
+    <p>If we ever update this privacy policy in a way that affects how your data is handled, we will update this page and revise the effective date at the top. Given the nature of the app, we do not anticipate meaningful changes — but we are committed to being transparent if anything shifts.</p>
+  </section>
+
+  <section>
+    <div class="section-number">07 — Contact</div>
+    <h2>Questions? We're easy to reach.</h2>
+    <p>If you have any questions about this policy or how Pit Box Moto handles your data, reach out directly:</p>
+    <div class="contact-block">
+      <p>Poolside Studios</p>
+      <a href="mailto:poolsidestudios@mac.com">poolsidestudios@mac.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Poolside Studios &nbsp;·&nbsp; Pit Box Moto &nbsp;·&nbsp; All rights reserved</p>
+</footer>
+
+</body>
+</html>
